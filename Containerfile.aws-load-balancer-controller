@@ -31,7 +31,7 @@ LABEL maintainer="Red Hat, Inc."
 LABEL com.redhat.component="aws-load-balancer-controller-container"
 LABEL name="albo/aws-load-balancer-controller-rhel8"
 LABEL cpe="cpe:/a:redhat:aws_lb_optr:1.2::el8"
-LABEL version="1.2.1"
+LABEL version="1.2.2"
 LABEL commit=${FULL_COMMIT}
 
 WORKDIR /
